@@ -12,7 +12,7 @@ Azure · Redis · Service Bus · Angular · Docker · CI/CD
 
 - Building payment-platform features for a fintech client
 - Running **ZippyProofs** — multi-tenant B2B SaaS, designed, built, and operated solo
-- Open to senior .NET contract work
+- Open to senior .NET contract work → [Upwork profile](https://www.upwork.com/freelancers/pavlheo)
 
 ## Selected work
 
