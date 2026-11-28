@@ -1,8 +1,9 @@
 # George Pavlovych
 
+
 Senior .NET engineer — 15+ years of C#/.NET in production, currently focused on payment
-platforms and fintech backends. I also design, ship, and **operate** my own multi-tenant
-B2B SaaS, so I care about what happens after the merge: security, monitoring, cost, and
+platforms and fintech backends. I was also the sole developer of a multi-tenant B2B SaaS,
+so I care about what happens after the merge: security, monitoring, cost, and
 keeping systems boring at 3 a.m.
 
 **Stack:** C# / .NET 8 · ASP.NET Core · Blazor · Dapper & EF Core · SQL Server / Azure SQL ·
@@ -11,10 +12,11 @@ PostgreSQL · Azure · AWS · Redis · Service Bus · Angular · Docker · CI/CD
 ## Now
 
 - Building payment-platform features on a fintech platform (.NET, AWS, PostgreSQL)
-- **ZippyProofs** — my own multi-tenant B2B SaaS (Blazor + .NET, React/Polotno editor)
-  
+
 ## Selected work
 
+- **ZippyProofs** — multi-tenant B2B SaaS for event production; sole developer of the
+  Blazor/.NET app and the React/Polotno design editor
 - [`commerce-catalog-sample`](https://github.com/gpavlovych/commerce-catalog-sample) —
   .NET 10 clean-architecture e-commerce catalog service: CQRS, Dapper over Azure SQL,
   Azure Functions, Testcontainers integration tests, Bicep IaC
