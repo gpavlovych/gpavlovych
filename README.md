@@ -5,15 +5,14 @@ platforms and fintech backends. I also design, ship, and **operate** my own mult
 B2B SaaS, so I care about what happens after the merge: security, monitoring, cost, and
 keeping systems boring at 3 a.m.
 
-**Stack:** C# / .NET 8 · ASP.NET Core · Dapper & EF Core · SQL Server / Azure SQL ·
-Azure · Redis · Service Bus · Angular · Docker · CI/CD
+**Stack:** C# / .NET 8 · ASP.NET Core · Blazor · Dapper & EF Core · SQL Server / Azure SQL ·
+PostgreSQL · Azure · AWS · Redis · Service Bus · Angular · Docker · CI/CD
 
 ## Now
 
-- Building payment-platform features for a fintech client
-- Running **ZippyProofs** — multi-tenant B2B SaaS, designed, built, and operated solo
-- Open to senior .NET contract work → [Upwork profile](https://www.upwork.com/freelancers/pavlheo)
-
+- Building payment-platform features on a fintech platform (.NET, AWS, PostgreSQL)
+- **ZippyProofs** — my own multi-tenant B2B SaaS (Blazor + .NET, React/Polotno editor)
+  
 ## Selected work
 
 - [`commerce-catalog-sample`](https://github.com/gpavlovych/commerce-catalog-sample) —
